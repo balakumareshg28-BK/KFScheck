@@ -1,0 +1,159 @@
+{
+ "seed": 2026,
+ "docs": 96,
+ "clean": {
+  "n": 30,
+  "falsePositives": 0
+ },
+ "types": [
+  {
+   "type": "apr_underreport",
+   "expected": "APR_MISMATCH",
+   "n": 6,
+   "detected": 6,
+   "rate": 1
+  },
+  {
+   "type": "hidden_charge",
+   "expected": "NET_MISMATCH",
+   "n": 6,
+   "detected": 6,
+   "rate": 1
+  },
+  {
+   "type": "gst_error",
+   "expected": "GST_CHECK",
+   "n": 6,
+   "detected": 6,
+   "rate": 1
+  },
+  {
+   "type": "emi_altered",
+   "expected": "RATE_EMI_INCONSISTENT",
+   "n": 6,
+   "detected": 6,
+   "rate": 1
+  },
+  {
+   "type": "flat_rate_emi",
+   "expected": "RATE_EMI_INCONSISTENT",
+   "n": 6,
+   "detected": 6,
+   "rate": 1
+  },
+  {
+   "type": "schedule_row_tampered",
+   "expected": "SCHEDULE_ROW_MISMATCH",
+   "n": 6,
+   "detected": 6,
+   "rate": 1
+  },
+  {
+   "type": "schedule_missing",
+   "expected": "SCHEDULE_MISSING",
+   "n": 6,
+   "detected": 6,
+   "rate": 1
+  },
+  {
+   "type": "validity_short",
+   "expected": "VALIDITY_SHORT",
+   "n": 6,
+   "detected": 6,
+   "rate": 1
+  },
+  {
+   "type": "proposal_missing",
+   "expected": "PROPOSAL_NO_MISSING",
+   "n": 6,
+   "detected": 6,
+   "rate": 1
+  },
+  {
+   "type": "cooling_off_missing",
+   "expected": "COOLING_OFF_MISSING",
+   "n": 6,
+   "detected": 6,
+   "rate": 1
+  },
+  {
+   "type": "apr_missing",
+   "expected": "APR_MISSING",
+   "n": 6,
+   "detected": 6,
+   "rate": 1
+  }
+ ],
+ "matrix": {
+  "clean": {
+   "HEADLINE_GAP": 21
+  },
+  "apr_underreport": {
+   "APR_MISMATCH": 6,
+   "HEADLINE_GAP": 4
+  },
+  "hidden_charge": {
+   "APR_MISMATCH": 6,
+   "NET_MISMATCH": 6,
+   "HEADLINE_GAP": 5
+  },
+  "gst_error": {
+   "GST_CHECK": 6,
+   "HEADLINE_GAP": 4,
+   "APR_MISMATCH": 1
+  },
+  "emi_altered": {
+   "APR_MISMATCH": 6,
+   "RATE_EMI_INCONSISTENT": 6,
+   "TOTAL_INTEREST_MISMATCH": 6,
+   "SCHEDULE_ROW_MISMATCH": 6,
+   "HEADLINE_GAP": 6
+  },
+  "flat_rate_emi": {
+   "APR_MISMATCH": 6,
+   "RATE_EMI_INCONSISTENT": 6,
+   "TOTAL_INTEREST_MISMATCH": 6,
+   "SCHEDULE_ROW_MISMATCH": 6,
+   "HEADLINE_GAP": 6
+  },
+  "schedule_row_tampered": {
+   "SCHEDULE_ROW_MISMATCH": 6,
+   "HEADLINE_GAP": 6
+  },
+  "schedule_missing": {
+   "SCHEDULE_MISSING": 6,
+   "HEADLINE_GAP": 4
+  },
+  "validity_short": {
+   "VALIDITY_SHORT": 6,
+   "HEADLINE_GAP": 6
+  },
+  "proposal_missing": {
+   "PROPOSAL_NO_MISSING": 6,
+   "HEADLINE_GAP": 6
+  },
+  "cooling_off_missing": {
+   "COOLING_OFF_MISSING": 6,
+   "HEADLINE_GAP": 5
+  },
+  "apr_missing": {
+   "APR_MISSING": 6,
+   "HEADLINE_GAP": 5
+  }
+ },
+ "flags": [
+  "APR_MISMATCH",
+  "APR_MISSING",
+  "COOLING_OFF_MISSING",
+  "GST_CHECK",
+  "HEADLINE_GAP",
+  "NET_MISMATCH",
+  "PROPOSAL_NO_MISSING",
+  "RATE_EMI_INCONSISTENT",
+  "SCHEDULE_MISSING",
+  "SCHEDULE_ROW_MISMATCH",
+  "TOTAL_INTEREST_MISMATCH",
+  "VALIDITY_SHORT"
+ ],
+ "msPerDocument": 0.4
+}

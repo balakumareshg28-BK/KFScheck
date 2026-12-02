@@ -1,0 +1,13 @@
+{
+ "name": "kfscheck",
+ "version": "1.0.0",
+ "private": true,
+ "description": "Checks the APR on a loan Key Facts Statement against the numbers.",
+ "scripts": {
+  "test": "node --test",
+  "benchmark": "node benchmark/run.mjs",
+  "bench:set": "node benchmark/make-extraction-set.mjs && python3 benchmark/render.py",
+  "bench:extract": "node benchmark/extract-eval.mjs",
+  "bench:mock": "node benchmark/extract-eval.mjs --mock"
+ }
+}
